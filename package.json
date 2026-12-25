@@ -1,0 +1,11 @@
+{
+  "name": "unicorn-adventure",
+  "private": true,
+  "scripts": {
+    "test": "node test/smoke.mjs",
+    "build": "python3 build_single.py"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}
